@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../../releases/latest"><img src="afis.png?v=2" alt="Control Machine — Windows ve Pardus" width="100%"></a>
+  <a href="../../releases/latest"><img src="afis.png?v=3" alt="Control Machine: Windows, Pardus ve Mac" width="100%"></a>
 </p>
 
 <p align="center">
@@ -10,6 +10,11 @@
   <a href="https://github.com/caglargulcek/ControlMachine/releases/download/v0.3.54/ControlMachine-Kurulum-0.3.54.exe"><img src="gorseller/indir-windows.png?v=2" alt="Windows Öğretmen indir" width="400"></a>
   <a href="https://github.com/caglargulcek/ControlMachine/releases/download/v0.3.54/ControlMachine-Pardus-Kurulum-0.3.54.deb"><img src="gorseller/indir-pardus.png?v=2" alt="Pardus Öğretmen indir" width="400"></a>
   <br>
+  <a href="https://www.controlmachine.com.tr/#mac"><img src="gorseller/indir-mac.png?v=1" alt="Mac Öğretmen: işlemci seçimi" width="400"></a>
+  <br>
+  <a href="https://github.com/caglargulcek/ControlMachine/releases/download/mac-0.3.54/ControlMachine-Mac-Apple-0.3.54.dmg"><img src="gorseller/indir-mac-silikon.png?v=1" alt="Mac, Apple silikon (M serisi) indir" width="276"></a>
+  <a href="https://github.com/caglargulcek/ControlMachine/releases/download/mac-0.3.54/ControlMachine-Mac-Intel-0.3.54.dmg"><img src="gorseller/indir-mac-intel.png?v=1" alt="Mac, Intel indir" width="276"></a>
+  <br>
   <a href="https://play.google.com/store/apps/details?id=tr.classcontrol.classcontrol_mobile"><img src="gorseller/indir-android-ogretmen.png?v=3" alt="Android Öğretmen: Google Play" width="276"></a>
   <a href="https://apps.apple.com/tr/app/control-machine-%C3%B6%C4%9Fretmen/id6834175312"><img src="gorseller/indir-ios-ogretmen.png?v=1" alt="iPhone Öğretmen: App Store" width="276"></a>
   <a href="https://controlmachine.com.tr/#uygulama"><img src="gorseller/indir-android-ogrenci.png?v=2" alt="Android Öğrenci indir" width="276"></a>
@@ -17,6 +22,8 @@
 </p>
 
 > 🐧 **Yeni: Pardus 25 desteği.** Pardus MEB LAB (ETAP 25), ETAP 23.4 ve Pardus 23 ile çalışır.
+
+> 💻 **Yeni: Mac öğretmen programı.** Apple silikon ve Intel işlemcili Mac bilgisayarlarda, macOS 14 ve sonrasında çalışır. [Sürüm notu](../../releases/tag/mac-0.3.54)
 
 ---
 
@@ -69,7 +76,7 @@
 
 | | |
 |---|---|
-| **Öğretmen bilgisayarı** | Windows 10 / 11 (64 bit) ya da Pardus 23 / 25 |
+| **Öğretmen bilgisayarı** | Windows 10 / 11 (64 bit), Pardus 23 / 25 ya da macOS 14 ve sonrası |
 | **Öğrenci bilgisayarları** | Windows 10 / 11, Pardus 23 / 25 ya da Android 7 ve üstü tablet |
 | **Ağ** | Öğretmen ve öğrenci bilgisayarları aynı okul ağında |
 | **İnternet** | Yalnızca ilk etkinleştirme için |
@@ -85,6 +92,9 @@
 
 > Kurulum dosyası henüz kod imzası taşımadığı için Windows **"Bilinmeyen yayıncı"** uyarısı gösterebilir:
 > **Ek bilgi › Yine de çalıştır** ile devam edin.
+
+**Mac:** İşlemcinize uygun `.dmg` dosyasını açıp Control Machine'i **Uygulamalar** klasörüne sürükleyin. macOS ilk açılışta programı
+engellerse **Sistem Ayarları › Gizlilik ve Güvenlik › Yine de Aç** seçeneğini kullanın. Ayrıntılar [Mac sürüm notunda](../../releases/tag/mac-0.3.54) yer alır.
 
 ### 2. Öğrenci bilgisayarları
 1. Öğretmen konsolunda **Güncelle › Kurulum paketi hazırla**'yı seçin (Windows ya da Pardus).
