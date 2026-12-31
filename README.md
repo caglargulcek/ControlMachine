@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/son%20s%C3%BCr%C3%BCm-v0.3.55-1F6FEB?style=for-the-badge&labelColor=0B2A5B" alt="Son sürüm"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/son%20s%C3%BCr%C3%BCm-v0.3.56-1F6FEB?style=for-the-badge&labelColor=0B2A5B" alt="Son sürüm"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/caglargulcek/ControlMachine/releases/download/v0.3.55/ControlMachine-Kurulum-0.3.55.exe"><img src="gorseller/indir-windows.png?v=2" alt="Windows Öğretmen indir" width="400"></a>
-  <a href="https://github.com/caglargulcek/ControlMachine/releases/download/v0.3.55/ControlMachine-Pardus-Kurulum-0.3.55.deb"><img src="gorseller/indir-pardus.png?v=2" alt="Pardus Öğretmen indir" width="400"></a>
+  <a href="https://github.com/caglargulcek/ControlMachine/releases/download/v0.3.56/ControlMachine-Kurulum-0.3.56.exe"><img src="gorseller/indir-windows.png?v=2" alt="Windows Öğretmen indir" width="400"></a>
+  <a href="https://github.com/caglargulcek/ControlMachine/releases/download/v0.3.56/ControlMachine-Pardus-Kurulum-0.3.56.deb"><img src="gorseller/indir-pardus.png?v=2" alt="Pardus Öğretmen indir" width="400"></a>
   <br>
   <a href="https://www.controlmachine.com.tr/#mac"><img src="gorseller/indir-mac.png?v=1" alt="Mac Öğretmen: işlemci seçimi" width="400"></a>
   <br>
