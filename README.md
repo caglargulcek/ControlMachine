@@ -12,8 +12,8 @@
   <br>
   <a href="https://www.controlmachine.com.tr/#mac"><img src="gorseller/indir-mac.png?v=1" alt="Mac Öğretmen: işlemci seçimi" width="400"></a>
   <br>
-  <a href="https://github.com/caglargulcek/ControlMachine/releases/download/mac-0.3.54/ControlMachine-Mac-Apple-0.3.54.dmg"><img src="gorseller/indir-mac-silikon.png?v=1" alt="Mac, Apple silikon (M serisi) indir" width="276"></a>
-  <a href="https://github.com/caglargulcek/ControlMachine/releases/download/mac-0.3.54/ControlMachine-Mac-Intel-0.3.54.dmg"><img src="gorseller/indir-mac-intel.png?v=1" alt="Mac, Intel indir" width="276"></a>
+  <a href="https://github.com/caglargulcek/ControlMachine/releases/download/mac-0.3.58/ControlMachine-Mac-Apple-0.3.58.dmg"><img src="gorseller/indir-mac-silikon.png?v=1" alt="Mac, Apple silikon (M serisi) indir" width="276"></a>
+  <a href="https://github.com/caglargulcek/ControlMachine/releases/download/mac-0.3.58/ControlMachine-Mac-Intel-0.3.58.dmg"><img src="gorseller/indir-mac-intel.png?v=1" alt="Mac, Intel indir" width="276"></a>
   <br>
   <a href="https://play.google.com/store/apps/details?id=tr.classcontrol.classcontrol_mobile"><img src="gorseller/indir-android-ogretmen.png?v=3" alt="Android Öğretmen: Google Play" width="276"></a>
   <a href="https://apps.apple.com/tr/app/control-machine-%C3%B6%C4%9Fretmen/id6834175312"><img src="gorseller/indir-ios-ogretmen.png?v=1" alt="iPhone Öğretmen: App Store" width="276"></a>
@@ -23,7 +23,7 @@
 
 > 🐧 **Yeni: Pardus 25 desteği.** Pardus MEB LAB (ETAP 25), ETAP 23.4 ve Pardus 23 ile çalışır.
 
-> 💻 **Yeni: Mac öğretmen programı.** Apple silikon ve Intel işlemcili Mac bilgisayarlarda, macOS 14 ve sonrasında çalışır. [Sürüm notu](../../releases/tag/mac-0.3.54)
+> 💻 **Yeni: Mac öğretmen programı.** Apple silikon ve Intel işlemcili Mac bilgisayarlarda, macOS 14 ve sonrasında çalışır. [Sürüm notu](../../releases/tag/mac-0.3.58)
 
 ---
 
@@ -94,7 +94,7 @@
 > **Ek bilgi › Yine de çalıştır** ile devam edin.
 
 **Mac:** İşlemcinize uygun `.dmg` dosyasını açıp Control Machine'i **Uygulamalar** klasörüne sürükleyin. macOS ilk açılışta programı
-engellerse **Sistem Ayarları › Gizlilik ve Güvenlik › Yine de Aç** seçeneğini kullanın. Ayrıntılar [Mac sürüm notunda](../../releases/tag/mac-0.3.54) yer alır.
+engellerse **Sistem Ayarları › Gizlilik ve Güvenlik › Yine de Aç** seçeneğini kullanın. Ayrıntılar [Mac sürüm notunda](../../releases/tag/mac-0.3.58) yer alır.
 
 ### 2. Öğrenci bilgisayarları
 1. Öğretmen konsolunda **Güncelle › Kurulum paketi hazırla**'yı seçin (Windows ya da Pardus).
